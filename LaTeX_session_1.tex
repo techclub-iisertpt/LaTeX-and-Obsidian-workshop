@@ -1,0 +1,384 @@
+\documentclass[12pt, a4paper]{report} %preamble
+
+\usepackage{graphicx}
+\usepackage{amsmath}% For the equation* environment
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{comment}
+\graphicspath{{Images/}}
+\title{LaTeX Session 1 }
+\author{Saranya S} 
+\date{January 20, 2026}
+
+
+\begin{document}
+\maketitle %date is default in \maketitle 
+\tableofcontents
+
+\chapter{Why do we have to learn LaTeX?}
+
+\begin{itemize}
+  \item LaTeX can handle huge amount of content including complex mathematics, eqautions in physics which are tedious to be displayed through other modes. 
+  \item Write your own CVs, resumes, science article, thesis, research papers etc. 
+  \item It has automated sub-headings, margins, table of contents and references.  
+    \item It has a great consistency, standard structure and wide range of scalability. 
+  \item It has predefined packages, classes, commands, environments which makes it lesser complex. 
+  \item Anyone can learn LaTeX. Learn it once and apply it whenever and wherever you need it. 
+\end{itemize}
+
+
+
+\chapter{Installation and Set-Up}
+
+Welcome to LaTeX workshop. As a first step we will be installing LaTeX through MiKTeX. There are other ways to use LaTeX like online editors such as Overleaf. \\ \\
+Step 1: To use LaTeX by installing the software open this link and follow the instructions : \url{https://miktex.org/download} 
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.80\textwidth]{Image1}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.80\textwidth]{Image2}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.80\textwidth]{Image3}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    After installation, you should be able to see this window. \linebreak
+    \includegraphics[width=0.80\textwidth]{Image5}
+\end{figure}
+
+
+\clearpage
+Step 2: To use LaTeX by online editor open this link and sign-up \\ \url{https://www.overleaf.com/}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.80\textwidth]{Image4}
+\end{figure}
+
+After following the above instructions, you have succesfully installed LaTeX. Now we can start building our document. 
+
+
+\chapter{The Preamble}
+
+Preamble is the initial set-up of the document. They are mandatory codes which needs to be included in the beginning of every document. All the commands should be enclosed within 
+\begin{verbatim} \begin{document} \end{verbatim} and \begin{verbatim}  \end{document} \end{verbatim}
+\begin{verbatim}
+\documentclass[12pt, a4paper]{report} %preamble
+\usepackage{graphicx}
+\usepackage{amsmath}% For the equation* environment
+\usepackage{url}
+\graphicspath{{Images/}}
+\title{LaTeX Session 1 }
+\author{Saranya S} 
+\date{January 20, 2026}
+
+\begin{document}
+\maketitle 
+\end{document}
+
+\end{verbatim}
+
+\chapter{Structuring, Formatting and Styling the document}
+
+\section{Making Sections and Subsections}
+
+\textbf{Hands-on exercise 1}\\ \\
+Restructure the below given paragraph by adding sections and subsections. \\
+
+\begin{center}
+\textbf{How to make a Pizza?!}
+\end{center}
+
+Pour half cup lukewarm water into a large mixing bowl. Ensure the water is warm and not hot. Add yeast and sugar. Stir and set aside undisturbed for 10 to 12 minutes. After 15 mins the yeast mixture should become bubbly or frothy indicating it is active. When the water turns frothy, add flour, salt and oil. Next mix and make a soft dough. Knead the dough very well until soft and elastic for about 5 to 6 mins. Apply a thin layer of oil to the bowl and dough. Keep covered with a moist cloth. Let it rise at room temperature until it doubles or triples. Puree or chop tomatoes finely. To make sauce, heat oil in a pan and saute garlic until it smells good. Add tomatoes, salt and sugar. Cook until the sauce thickens and is of spreading consistency. Add herbs and crushed pepper. When the dough rises well, punch it a few times to deflate. Knead it a bit and gently shape it into round balls. Preheat the oven to the highest temperature. Sprinkle some cornmeal over the pizza tray. Flatten the dough to a thin even base. Spread the pizza sauce, layer the grated cheese and then the veggies. Lastly, sprinkle Italian herbs and red chili flakes. Bake for 10 to 12 mins. Slice and serve.\\
+
+
+[Hints: Preparing the dough, Resting the dough, Making the sauce, Kneading the dough, Oven set-up and layering your pizza]\\
+
+
+\begin{verbatim}
+Use the below given commands to restructure it by yourself! 
+\section{add your text}
+\subsection{add your text}
+\end{verbatim}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1.10\textwidth]{Image6}
+            \caption{After successfully adding sections and subsections you should be able to view it like this}
+\end{figure}
+\clearpage
+
+\section{Inserting a table}
+
+Tables help us organize information and aids in easy display. \\ \\
+
+\textbf{Hands-on exercise 2}\\ \\
+
+Reframe the below given set of information into a neat table.  \\ 
+
+\textbf{Courses in IISER Tirupati} \\ 
+
+\begin{itemize}
+\item First year courses include BIO121 - Introduction to Genetics and Molecular Biology, CHM121 - Elementary Inorganic Chemistry, MTH 121- Linear algebra and Applications. \\ 
+\item Second year courses include PHY221 - Classical Mechanics, BIO221 - Biochemistry , MTH222 - Real Analysis. \\ 
+\item To list a few third year courses: BIO324 - Animal Physiology, PHY322 - Condensed Matter Physics \\  
+\end{itemize}
+
+[Use column names as Year of study, Course Code, Course Name and Subject]
+\clearpage
+
+\begin{verbatim}
+Use the below given commands to restructure it by yourself! 
+\begin{center}
+\begin{table}[h!]
+\begin{tabular}{ |c|c|p{1cm}|c| } 
+\hline
+c1 & c2 & c3 & c4 \\
+\hline
+data 11 & data 12 & data 13 & data 14\\ 
+....
+....
+....
+data n1 & data n2 & data n3 & data n4\\ 
+\hline
+\end{tabular}
+\caption{Course structure in IISER Tirupati}
+\end{table}
+\end{center}
+\end{verbatim}
+
+\textbf{For simplifying our task, we can also use this webiste to create tables in LaTeX 
+\url{https://www.tablesgenerator.com/latex_tables#}}
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1.10\textwidth]{Image7}
+        \caption{After successfully creating a table you should be able to view it like this}
+\end{figure}
+\clearpage
+
+\section{Inserting figures and captioning them}
+Figures are an integral part of documents. Captioning and referencing them is vital. Use the code given below to insert your image. \\ \\
+\textbf{Hands-on exercise 3}\\ \\
+Download a picture of your choice. Use the below given commands to insert your picture. 
+
+\begin{verbatim}
+\begin{figure}[h] 
+    \centering
+    \includegraphics[width=0.90\textwidth]{your_image_name}
+    \caption{your_caption}
+    \label{fig:your_image_name}
+\end{figure}
+\end{verbatim} 
+
+
+The cosmos is an ancient and orderly system that encompasses all of space, time, and the starstuff from which we are made. It remains a vast frontier of mystery where billions of galaxies drift through an ever-expanding ocean of dark energy and light. Figure \ref{fig:space_wallpaper_pc} shows an images of cosmos 
+\begin{figure}[h] 
+    \centering
+    \includegraphics[width=0.90\textwidth]{space_wallpaper_pc}
+    \caption{This is an image of cosmos}
+    \label{fig:space_wallpaper_pc}
+\end{figure}
+\clearpage 
+
+\section{Inserting Table of Contents} 
+\begin{verbatim}
+Add the below given line after \maketitle command in the preamble 
+to insert Table of Contents. 
+
+\tableofcontents
+\end{verbatim}
+
+\section{Writing Abstract} 
+
+\begin{verbatim}
+
+To insert your abstract use the below given commands 
+\begin{abstract}
+.........................
+\end{abstract}
+\end{verbatim}
+\begin{figure}[h] 
+    \centering
+    \includegraphics[width=0.90\textwidth]{Image8}
+\end{figure}
+
+\clearpage
+
+\section{Adding References} 
+
+References play a major role in scientific writing. Proper references helps the reader as well as provides credits to the source. \\ \\
+\textbf{Hands-on exercise 4}\\ 
+Use the below given code to learn how to add references to your text. 
+
+\begin{verbatim}
+your_content \cite{1}.
+
+\begin{thebibliography}{9}
+\bibitem{1}
+your reference 1
+
+\bibitem{2}
+your reference 2
+
+\bibitem{3}
+your reference 3
+
+
+\bibitem{4}
+your reference 4
+
+\bibitem{5}
+your reference 5
+
+\end{thebibliography}
+\end{verbatim} 
+
+The collective behavior of large groups of animals is an imposing natural phenomenon, very hard to cast into a systematic theory \cite{1}. Physicists have long hoped that such collective behaviors in biological systems could be understood in the same way as we understand collective behavior in physics, where statistical mechanics provides a bridge between microscopic rules and macroscopic phenomena \cite{2}. A natural test case for this approach is the emergence of order in a flock of birds: Out of a network of distributed interactions among the individuals, the entire flock spontaneously chooses a unique direction in which to fly \cite{3,4}, much as local interactions among individual spins in a ferromagnet lead to a spontaneous magnetization of the system as a whole \cite{5}. 
+
+\begin{thebibliography}{9}
+\bibitem{1}
+S Camazine, et al. Self-Organization in Biological Systems (Princeton Univ Press, Princeton, 2003).
+
+\bibitem{2}
+PW Anderson, More is different. Science 177, 393–396 (1972).
+
+\bibitem{3}
+KG Wilson, Problems in physics with many scales of length. Sci Am 241, 158–179 (1979).
+
+
+\bibitem{4}
+ID Couzin, J Krause, Self-organization and collective behavior in vertebrates. Adv Study Behav 32, 1–75 (2003).
+
+\bibitem{5}
+J Binney, NJ Dowrick, AJ Fisher, MEJ Newman The Theory of Critical Phenomena (Oxford Univ Press, Oxford, 1992).
+
+\end{thebibliography}
+
+
+\chapter{Mathematical Framework}
+
+
+Import amsmath package in the preamble to execute math functions 
+\begin{verbatim}
+\usepackage{amsmath}
+\end{verbatim}
+
+\section{How to represent equations?} 
+
+\subsection{Single equations} 
+\begin{equation} a^2 + b^2 = c^2 \end{equation} %/ with number 
+\begin{equation*} a^2 + b^2 = c^2 \end{equation*} %/ without number 
+\\
+
+\textbf{Hands-on exercise 5}\\ 
+
+Type the famous Einstein's mass-energy equivalence equation and number it using the below given code. 
+\begin{verbatim}
+\begin{equation} 
+your equation 
+\end{equation} % with number 
+\end{verbatim}
+
+\subsection{Split equations} 
+\begin{equation}\label{xx} \begin{split} a& =b+c-d\\ & \quad +e-f\\ & =g+h\\ & =i \end{split} \end{equation}
+
+\subsection{Mutual alignment of equations}
+\begin{align}
+x&=y & X&=Y & a&=b+c\\
+x’&=y’ & X’&=Y’ & a’&=b\\
+x+x’&=y+y’  & X+X’&=Y+Y’ & a’b&=c’b
+\end{align}
+
+
+\subsection{Structuring of equation with naming}
+
+\begin{equation*} \left.\begin{aligned} B’&=-\partial\times E,\\ E’&=\partial\times B- 4\pi j, \end{aligned} \right\} \qquad \text{Maxwell’s equations} \end{equation*}
+
+
+\subsection{Partial differential equation}
+$\partial_s f(x) = \frac{\partial}{\partial x_0} f(x)\quad \text{for $x= x_0 + I x_1.$}$
+
+
+\section{Representing Fractions} 
+
+Here is an example of an equation involving fractions. The Lens makers formula \\ \\
+\begin{center}
+{$\frac{1}{f} = (\mu - 1)[\frac{1}{R_1} - \frac{1}{R_2}]$} 
+\end{center}
+
+\textbf{Hands-on exercise 6}\\ 
+
+Type the Laplacian equation in three dimensional cartesian coordinate system. Note this involves knowledge of using partial-differential equations and fractions in equations.  \\
+
+
+\begin{comment}
+\begin{center}
+$\nabla^2 f = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} + \frac{\partial^2 f}{\partial z^2}$
+\end{center}
+\end{comment}
+
+\section{Representing Matrices} 
+\begin{center}
+$\begin{bmatrix}
+60d & 27a & 31e\\
+55a & 34b & 90c\\
+30t & 86r & 25f
+\end{bmatrix}$
+\end{center}
+
+
+\section{Representing Square roots}
+Equation involving sqaure root and fraction: $\sqrt{\dfrac{1}{k}\log_2 c(f)}$\
+
+Continued Fractions : 
+$\cfrac{1}{\sqrt{2}+ \cfrac{1}{\sqrt{2}+ 2 + \cfrac{1}{\sqrt{2}+\dotsb }}}$
+
+\textbf{Hands-on exercise 7}\\ 
+
+Type the equation for roots of a quadratic equation ($ax^2 + bx + c = 0$)
+
+\begin{comment}
+\begin{equation}
+x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}.
+\end{equation}
+\end{comment}
+
+\section{Representing Summations, Limits, and Integrals}
+
+\subsection{Summations}
+Summation: $\displaystyle{\sum \limits_{n=1}^{\infty}ar^n=a+ar+ar^2+\cdots +ar^n}$\\
+
+\subsection{Integrals}
+Indefinte integral: $\int f(x) \ dx $\\ \\
+Definite integral: $\int_{a}^{b} f(x) \ dx$\\ \\
+Double integral: $\iint_D f(x,y) \ adx\ dy$\\ \\
+Triple integral: $\iiint_V f(x,y,z) \,dx\,dy\,dz$\\ \\
+Closed integral: $\oint_C f(z) \,dz$\\ \\
+Multiple inegrals: $\idotsint f(x) \,dx $\\
+
+\subsection{Limits}
+$\lim \limits_{x \to a^-} f(x)$\\
+$\lim \limits_{x \to a^+} f(x)$\\
+$\displaystyle{\lim \limits_{x \to a} \frac{f(x)-f(a)}{x-a}=f'(a)}$\\
+
+
+\textbf{Hands-on exercise 8 - Home Work}\\ 
+
+Evaluate the definite integral step by step. 
+
+\begin{center}
+$$\int_{1}^{3} (3x^2 + 2x + 1) dx$$ 
+\end{center}
+
+
+\end{document}
